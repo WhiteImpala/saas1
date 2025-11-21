@@ -1,0 +1,17 @@
+# Ignore common files in Docker build
+.git
+.gitignore
+.dockerignore
+.DS_Store
+.env.local
+.env.*.local
+*.log
+node_modules/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.env
+README.md
+DOCKER_GUIDE.md
